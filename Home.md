@@ -1,4 +1,6 @@
 Welcome to the training wiki!
 第一段
+
 第二段
+
 第三段。
