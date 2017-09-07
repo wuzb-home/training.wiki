@@ -10,7 +10,6 @@ Welcome to the training wiki!
 ### 标题3
 
 > 引用1
-
 其余内容
 
 > 引用2
